@@ -1,4 +1,4 @@
 ## Hello, I am currently
-- Working on [campus-bookings](https://github.com/ArithmeticLogic/campus-bookings)
+- Working on [booking-application](https://github.com/ArithmeticLogic/booking-application)
 - Learning C#, NextJS
 - Reading The Road to React
